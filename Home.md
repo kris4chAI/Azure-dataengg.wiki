@@ -1,1 +1,1 @@
-$:/plugins/kookma/tamasha
+[$:/config/KookmaPluginLibrary](https://kookma.github.io/TW-Tamasha/#%24%3A%2Fconfig%2FKookmaPluginLibrary)
